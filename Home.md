@@ -1,6 +1,8 @@
 Readable is a content and comment web app. Users can post content to predefined categories, comment on their posts and other users' posts, and vote on posts and comments. Users can also edit and delete posts and comments.
 
-The following pages were designed using Keynote. They were used as a basis for page design for the frontend app.
+The following pages were designed using Keynote to help visualize the application. Chrome developer tools helped in extracting element design from the Udacity site pages. CSS grid was used to layout the major components in the pages. Currently media queries and responsive design elements have not been implemented.
+
+The pages were used as a basis for page design for the frontend app.
 
 ![](https://github.com/quickrworld/readables/blob/master/frontend/public/readable-page1.png)
 
