@@ -4,9 +4,7 @@ The following pages were designed using Keynote to help visualize the applicatio
 
 Responsive design elements have been implemented using the window.matchMedia and the mediaQueryListener event listener. One breakpoint has been set at 900px client width. Below this width the sidebar will disappear. The user can click the blue hamburger button to toggle the sidebar at any time.
 
-The application works on recent versions of three popular browsers, namely, -- Chrome, Firefox, and Safari.
-
-Testing has been done only on MacBook.
+The application works on recent versions of popular browsers. Testing has been done on three browsers, namely, -- Chrome, Firefox, and Safari on MacBook.
 
 The following Keynote generated pages were used as a basis for page design for the frontend app.
 
