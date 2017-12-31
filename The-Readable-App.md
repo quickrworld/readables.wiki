@@ -13,3 +13,8 @@ The following Keynote generated pages were used as a basis for page design for t
 ***
 
 ![](https://github.com/quickrworld/readables/blob/master/frontend/public/readabe-page2.png)
+
+***
+
+Many thanks to Luiz for guidance throughout the project.
+Other than the course material MDN and Dan Abramov's sites have been useful resources.
